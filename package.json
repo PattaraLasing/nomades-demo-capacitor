@@ -20,6 +20,7 @@
     "@capacitor/angular": "^2.0.3",
     "@capacitor/camera": "^8.2.0",
     "@capacitor/core": "latest",
+    "@capacitor/filesystem": "^8.1.2",
     "@capacitor/geolocation": "^8.2.0",
     "@capacitor/motion": "^8.0.0",
     "@ionic/pwa-elements": "^3.4.0",
